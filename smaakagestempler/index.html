@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IT-småkagestempler</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+body { margin: 0 }
+/* Layout: et bageark med seks kager, hver med sit stempelhoved ved siden af */
+:root {
+  --bg: #F3F1EC;
+  --surface: #FBFAF7;
+  --fg: #201C17;
+  --muted: #6A6157;
+  --line: #DAD3C7;
+  --dough: #B07A34;
+  --stamp: #5F7899;
+  --display: "Fraunces", Georgia, serif;
+  --ui: "Instrument Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #181613; --surface: #211E1A; --fg: #EDE8E0; --muted: #A59C90; --line: #38332C; --dough: #E0A95A; --stamp: #9DB4D2; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #181613; --surface: #211E1A; --fg: #EDE8E0; --muted: #A59C90; --line: #38332C; --dough: #E0A95A; --stamp: #9DB4D2; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--ui); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-block: 48px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 32px; align-items: center; margin-bottom: 40px; }
+@media (max-width: 760px) { header { grid-template-columns: 1fr; } }
+.intro { display: grid; gap: 10px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--display); font-size: clamp(30px, 4.4vw, 44px); line-height: 1.08; margin: 0; font-weight: 600; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--dough); }
+.intro p { margin: 0; color: var(--muted); max-width: 60ch; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.hero figure { margin: 0; background: #F3F1EC; border: 1px solid var(--line); border-radius: 6px; padding: 10px; display: grid; gap: 6px; }
+.hero img { width: 100%; height: auto; display: block; }
+.hero figcaption { font-family: var(--mono); font-size: 11px; color: #6A6157; text-align: center; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+article { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 20px; display: grid; gap: 12px; min-width: 0; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: center; }
+.pair img { width: 100%; height: auto; display: block; }
+.pair .stamp { background: #F3F1EC; border-radius: 4px; }
+.labels { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; font-family: var(--mono); font-size: 11px; color: var(--muted); text-align: center; }
+h2 { margin: 0; font-family: var(--display); font-size: 22px; font-weight: 600; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+h2 .tag { font-family: var(--mono); font-size: 12px; font-weight: 400; color: var(--muted); }
+article p { margin: 0; font-size: 14px; }
+
+.notes { margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.notes section { display: grid; gap: 8px; align-content: start; }
+.notes h3 { margin: 0; font-size: 16px; }
+.notes ul { margin: 0; padding-left: 20px; color: var(--muted); display: grid; gap: 4px; }
+.notes b { color: var(--fg); font-weight: 600; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <div class="intro">
+      <div class="eyebrow">Småkagestempel · Ø 50 mm · 40 mm høj · 6 motiver</div>
+      <h1>IT-småkager med <em>ét håndtag</em> og seks hoveder</h1>
+      <p>Et fælles håndtag og seks stempelhoveder, der kan skiftes. Håndtaget har en sekskantet tap, der passer i et hul bag på hvert hoved. Så skal du kun printe ét håndtag, og det sparer både filament og printtid.</p>
+      <p>Motiverne står 2 mm op og er spejlvendt på stemplet, så de vender rigtigt i kagen. Billederne til venstre i hvert kort viser kagen, og billederne til højre viser stemplet.</p>
+    </div>
+    <div class="hero">
+      <figure><img src="samlet.png" alt="Håndtaget sat på et stempelhoved"><figcaption>Samlet, 40 mm</figcaption></figure>
+      <figure><img src="Smaakagestempel_haandtag.png" alt="Håndtaget vendt med knoppen nedad og tappen opad, som det printes"><figcaption>Håndtaget, som det printes</figcaption></figure>
+    </div>
+  </header>
+
+  <section class="grid">
+    <article>
+      <div class="pair"><img src="kode.svg" alt="Kage med tegnene &lt;/&gt;"><img class="stamp" src="Smaakagestempel_hoved_kode.png" alt="Stempelhoved med spejlvendt &lt;/&gt;"></div>
+      <div class="labels"><span>i kagen</span><span>stemplet</span></div>
+      <h2>&lt;/&gt; <span class="tag">Coding</span></h2>
+      <p>Spidse parenteser og en skråstreg. På stemplet hælder stregen den anden vej.</p>
+    </article>
+    <article>
+      <div class="pair"><img src="database.svg" alt="Kage med en database-cylinder"><img class="stamp" src="Smaakagestempel_hoved_database.png" alt="Stempelhoved med database-cylinder"></div>
+      <div class="labels"><span>i kagen</span><span>stemplet</span></div>
+      <h2>Database <span class="tag">Data Engineering</span></h2>
+      <p>En cylinder med tre bånd, som det klassiske databaseikon.</p>
+    </article>
+    <article>
+      <div class="pair"><img src="sky.svg" alt="Kage med en sky og en pil op"><img class="stamp" src="Smaakagestempel_hoved_sky.png" alt="Stempelhoved med sky og pil"></div>
+      <div class="labels"><span>i kagen</span><span>stemplet</span></div>
+      <h2>Sky <span class="tag">Cloud</span></h2>
+      <p>En sky med en pil, der går op gennem bunden, som et upload.</p>
+    </article>
+    <article>
+      <div class="pair"><img src="bille.svg" alt="Kage med en bille"><img class="stamp" src="Smaakagestempel_hoved_bille.png" alt="Stempelhoved med bille"></div>
+      <div class="labels"><span>i kagen</span><span>stemplet</span></div>
+      <h2>Bille <span class="tag">Bug</span></h2>
+      <p>En bille med seks ben, følehorn og en streg ned ad ryggen.</p>
+    </article>
+    <article>
+      <div class="pair"><img src="terminal.svg" alt="Kage med terminal-prompt &gt;_"><img class="stamp" src="Smaakagestempel_hoved_terminal.png" alt="Stempelhoved med spejlvendt terminal-prompt"></div>
+      <div class="labels"><span>i kagen</span><span>stemplet</span></div>
+      <h2>&gt;_ <span class="tag">Terminal</span></h2>
+      <p>En prompt i et vindue med runde hjørner.</p>
+    </article>
+    <article>
+      <div class="pair"><img src="binaer.svg" alt="Kage med 01 over 10"><img class="stamp" src="Smaakagestempel_hoved_binaer.png" alt="Stempelhoved med spejlvendt 01 10"></div>
+      <div class="labels"><span>i kagen</span><span>stemplet</span></div>
+      <h2>01 10 <span class="tag">Binary</span></h2>
+      <p>To linjer med tal. Cifrene er tegnet som streger, så de bliver lige tykke som de andre motiver.</p>
+    </article>
+  </section>
+
+  <section class="notes">
+    <section>
+      <h3>Mål</h3>
+      <ul>
+        <li><b>Hoved:</b> Ø 50 mm over bølgekanten. Bundpladen er 7 mm, og motiv og kant står 2 mm op.</li>
+        <li><b>Streger:</b> 2,4 mm brede ved roden og 1,8 mm i toppen. Den lille hældning gør, at dejen slipper lettere.</li>
+        <li><b>Håndtag:</b> 31 mm højt med en flange på Ø 40 mm og en knop på Ø 33 mm. Samlet højde: 40 mm.</li>
+        <li><b>Samling:</b> en sekskantet tap på 14 mm over fladerne, 4,5 mm lang. Hullet i hovedet er 0,15 mm større i hver side.</li>
+      </ul>
+    </section>
+    <section>
+      <h3>Print</h3>
+      <ul>
+        <li><b>Printer:</b> Bambu Lab P1S med 0,4 mm dyse og 0,20 mm lag. PLA, ingen support.</li>
+        <li><b>Hoveder:</b> printes med motivet opad. Ca. 1 time og 9 g pr. stk.</li>
+        <li><b>Håndtag:</b> printes på hovedet med knoppens flade top på pladen. Ca. 1 t 17 min og 11 g.</li>
+        <li><b>Hele sættet</b> på én plade: ca. 7 t 26 min og 64 g.</li>
+      </ul>
+    </section>
+    <section>
+      <h3>Fødevaresikkerhed</h3>
+      <ul>
+        <li>Læg madfilm eller bagepapir mellem stempel og dej. Et 3D-print har små riller, hvor dej og bakterier kan sætte sig.</li>
+        <li>Rul dejen ud til 5-7 mm, og drys lidt mel på, før du stempler.</li>
+        <li>Vask stemplet i hånden i lunkent vand. PLA bliver blødt i opvaskemaskinen.</li>
+      </ul>
+    </section>
+  </section>
+</div>
+</body>
+</html>
