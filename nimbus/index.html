@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nimbus+ på væggen</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+body { margin: 0 }
+/* Layout: tre tegningskort side om side på bred skærm, hver med controlleren på holderen og holderen alene */
+:root {
+  --bg: #ECEDEA;
+  --surface: #F8F8F6;
+  --fg: #1C1E21;
+  --muted: #5D636B;
+  --line: #CDD0D2;
+  --accent: #E8590C;
+  --display: "Space Grotesk", system-ui, sans-serif;
+  --ui: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #16181A; --surface: #1F2225; --fg: #E7E9EB; --muted: #9AA1A9; --line: #33383D; --accent: #FF8A4C; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #16181A; --surface: #1F2225; --fg: #E7E9EB; --muted: #9AA1A9; --line: #33383D; --accent: #FF8A4C; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--ui); font-size: 15px; line-height: 1.55; }
+a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 48px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: grid; gap: 10px; max-width: 70ch; margin-bottom: 36px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--display); font-size: clamp(30px, 4.4vw, 44px); line-height: 1.08; margin: 0; font-weight: 600; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--accent); }
+header p { margin: 0; color: var(--muted); }
+
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 980px) { .grid { grid-template-columns: 1fr; } }
+article { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 20px; display: grid; gap: 14px; align-content: start; min-width: 0; }
+.shots { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 0; }
+.shots img { display: block; width: 100%; height: 240px; object-fit: contain; background: #ECEDEA; border-radius: 4px; }
+.shots img.small { height: 170px; }
+.shots figcaption { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+h2 { margin: 0; font-family: var(--display); font-size: 24px; font-weight: 600; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+h2 .tag { font-family: var(--mono); font-size: 12px; font-weight: 400; color: var(--muted); }
+article p { margin: 0; }
+dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; font-size: 13.5px; }
+dt { font-family: var(--mono); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding-top: 2px; }
+dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+section.more { margin-top: 40px; display: grid; gap: 12px; max-width: 80ch; }
+section.more h3 { margin: 0; font-family: var(--display); font-size: 20px; font-weight: 600; }
+section.more ul { margin: 0; padding-left: 20px; color: var(--muted); display: grid; gap: 6px; }
+section.more b { color: var(--fg); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">SteelSeries Nimbus+ · 149,9 × 109,9 × 63,3 mm · 243 g</div>
+    <h1>Controlleren <em>på væggen</em> med én skrue og mindre plast</h1>
+    <p>Tre vægholdere med samme mål som <a href="https://makerworld.com/en/models/3024473">Universal Game Controller Wall Mount Stand</a>: controlleren står på en hylde mellem grebene med 45 mm fri dybde ud til en læbe på 18 × 22 mm, og én skrue midt i bagpladen holder det hele. Originalen bruger ca. 25 cm³ plast. Forslagene bruger fra 16 til 11 cm³.</p>
+  </header>
+
+  <section class="grid">
+    <article>
+      <figure class="shots">
+        <img src="Nimbus_holder_ramme_med_controller.png" alt="Nimbus+ står på holderen Ramme, set forfra">
+        <img class="small" src="Nimbus_holder_ramme.png" alt="Holderen Ramme alene med store sekskantede huller i bagplade og hylde">
+        <figcaption>Med controlleren (forenklet) · holderen alene</figcaption>
+      </figure>
+      <h2>Ramme <span class="tag">tættest på originalen</span></h2>
+      <p>Originalens omrids på 66 × 53 × 39 mm, men plade og hylde er 4 mm i stedet for 7 og 5 mm. Den store afstiver er skiftet ud med tre smalle ribber, og bagplade og hylde har store sekskantede huller. Controlleren hviler på hele bredden, ligesom på originalen.</p>
+      <dl>
+        <dt>Mål</dt><dd>66 × 53 × 39 mm</dd>
+        <dt>Plast</dt><dd>16,4 cm³ (originalen 25,2)</dd>
+        <dt>Print</dt><dd>Ca. 1 t 49 min, 14,8 g</dd>
+        <dt>Pas på</dt><dd>Hylden er 66 mm bred og skal kunne være mellem grebene</dd>
+      </dl>
+    </article>
+
+    <article>
+      <figure class="shots">
+        <img src="Nimbus_holder_gaffel_med_controller.png" alt="Nimbus+ står på holderen Gaffel, set forfra">
+        <img class="small" src="Nimbus_holder_gaffel.png" alt="Holderen Gaffel alene: to arme, en tværbjælke med læben og en T-formet bagplade">
+        <figcaption>Med controlleren (forenklet) · holderen alene</figcaption>
+      </figure>
+      <h2>Gaffel <span class="tag">åben</span></h2>
+      <p>Hylden er en åben ramme: to arme langs kanterne og en tværbjælke forrest, som bærer læben. Bagpladen er et T med en lav tværbjælke og en søjle op til skruen. Controlleren står stadig på hele bredden, men der er kun plast, hvor den rører.</p>
+      <dl>
+        <dt>Mål</dt><dd>66 × 53 × 39 mm</dd>
+        <dt>Plast</dt><dd>15,0 cm³</dd>
+        <dt>Print</dt><dd>Ca. 1 t 30 min, 12,5 g</dd>
+        <dt>Pas på</dt><dd>Hylden er 66 mm bred og skal kunne være mellem grebene</dd>
+      </dl>
+    </article>
+
+    <article>
+      <figure class="shots">
+        <img src="Nimbus_holder_tunge_med_controller.png" alt="Nimbus+ står på holderen Tunge, set forfra">
+        <img class="small" src="Nimbus_holder_tunge.png" alt="Holderen Tunge alene: en smal bagplade og en 26 mm bred tunge med læbe">
+        <figcaption>Med controlleren (forenklet) · holderen alene</figcaption>
+      </figure>
+      <h2>Tunge <span class="tag">mindst plast</span></h2>
+      <p>Kun en 26 mm bred tunge midt under controlleren med samme læbe og samme dybde. Den bruger under halvt så meget plast som originalen og kan næsten ikke ses, når controlleren står på den. Da den er smal, er der god plads til grebene.</p>
+      <dl>
+        <dt>Mål</dt><dd>26 × 53 × 39 mm</dd>
+        <dt>Plast</dt><dd>11,2 cm³</dd>
+        <dt>Print</dt><dd>Ca. 1 t 4 min, 8,9 g</dd>
+        <dt>Pas på</dt><dd>Controlleren kan vippe lidt til siden, hvis den sættes skævt på</dd>
+      </dl>
+    </article>
+  </section>
+
+  <section class="more">
+    <h3>Fælles for alle tre</h3>
+    <ul>
+      <li><b>Én skrue:</b> Ø 4,5 mm hul 27 mm over bunden med 90° undersænkning på forsiden, til en 4 mm undersænket skrue. Brug en rawplug i murværk. Skruen sidder bag controlleren og kan ikke ses. Controlleren hænger lige under skruen, så holderen ikke drejer.</li>
+      <li><b>Mål som originalen:</b> 45 mm fra bagpladen ud til læben, læben er 18 mm bred og 22 mm høj, og bagpladen er 39 mm høj. Samlet dybde er 53 mm i stedet for 56, fordi bagpladen er tyndere.</li>
+      <li><b>Print:</b> som den sidder, med hylden på pladen og uden support. Bambu Lab P1S, 0,4 mm dyse, 0,20 mm lag, PLA, 3 vægge og 20 % infill.</li>
+      <li><b>Controlleren på billederne</b> er en forenklet model ud fra SteelSeries' mål. Afstanden mellem grebene er ikke opgivet, så mål den, før du vælger Ramme eller Gaffel.</li>
+    </ul>
+  </section>
+</div>
+</body>
+</html>
